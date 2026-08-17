@@ -1,0 +1,6 @@
+{
+  "name": "Inolas Nearby",
+  "description": "Offline discovery, decentralized mesh networking, and high-speed Wi-Fi LAN peer-to-peer communication for the Inolas ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
